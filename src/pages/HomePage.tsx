@@ -313,7 +313,7 @@ export default function HomePage() {
           media="image"
           title="Local Matcha Love"
           label="What Kahului is saying"
-          imageSrc="https://img.b2bpic.net/free-photo/hot-green-tea-glass-with-cream-topped-with-green-tea-decorated-with-green-tea-powder_1150-23336.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/hot-green-tea-glass-with-cream-topped-with-green-tea-decorated-with-green-tea-powder_1150-23336.jpg?_wi=1"
           items={[
             {
               title: "Best Strawberry Matcha",
