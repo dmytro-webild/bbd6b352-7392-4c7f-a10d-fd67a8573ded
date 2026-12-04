@@ -95,7 +95,7 @@ export default function Layout() {
             text: "Da Tambayan Corner · 70 Lono Ave",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/hot-green-tea-glass-with-cream-topped-with-green-tea-decorated-with-green-tea-powder_1150-23336.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/hot-green-tea-glass-with-cream-topped-with-green-tea-decorated-with-green-tea-powder_1150-23336.jpg?_wi=2"
           imageAlt="Iced matcha latte in glass at Luna's Matcha truck"
           model={{
             at: 0,
